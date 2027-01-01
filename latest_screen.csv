@@ -1,2 +1,11 @@
 ,ticker,score,max_score,close,rsi,pe,roe_pct,debt_to_equity,stop_loss,target,reward_risk,resistance_20d,criteria_met
-1,AUBANK,6,9,965.5,51.1,,,,928.37,1039.76,2.0,978.8,"uptrend_vs_sma50, sma20_above_sma50, rsi_in_range_45_68, macd_above_signal, macd_recent_crossover, volume_above_avg"
+1,POWERGRID,8,9,272.25,57.6,15.6,15.7,1.46,263.72,289.31,2.0,273.7,"uptrend_vs_sma50, sma20_above_sma50, rsi_in_range_45_68, macd_above_signal, macd_recent_crossover, profitable_reasonable_pe, healthy_roe_above_12pct, manageable_debt_to_equity"
+2,IOC,8,9,144.71,55.8,4.1,22.6,0.58,140.55,153.03,2.0,147.3,"uptrend_vs_sma50, sma20_above_sma50, rsi_in_range_45_68, macd_above_signal, macd_recent_crossover, profitable_reasonable_pe, healthy_roe_above_12pct, manageable_debt_to_equity"
+3,AUBANK,7,9,968.8,52.3,23.2,15.7,,932.14,1042.12,2.0,978.8,"uptrend_vs_sma50, sma20_above_sma50, rsi_in_range_45_68, macd_above_signal, macd_recent_crossover, profitable_reasonable_pe, healthy_roe_above_12pct"
+4,ITC,7,9,297.25,49.6,19.7,26.8,0.01,288.5,314.75,2.0,305.5,"uptrend_vs_sma50, sma20_above_sma50, rsi_in_range_45_68, macd_recent_crossover, profitable_reasonable_pe, healthy_roe_above_12pct, manageable_debt_to_equity"
+5,TECHM,7,9,914.5,48.5,29.4,19.2,0.07,876.62,990.26,2.0,963.05,"uptrend_vs_sma50, sma20_above_sma50, rsi_in_range_45_68, macd_recent_crossover, profitable_reasonable_pe, healthy_roe_above_12pct, manageable_debt_to_equity"
+6,PETRONET,7,9,327.7,45.6,10.6,20.4,0.09,314.83,353.44,2.0,347.95,"uptrend_vs_sma50, sma20_above_sma50, rsi_in_range_45_68, macd_recent_crossover, profitable_reasonable_pe, healthy_roe_above_12pct, manageable_debt_to_equity"
+7,COALINDIA,6,9,390.0,52.9,7.2,28.3,0.12,380.26,409.48,2.0,391.1,"rsi_in_range_45_68, macd_above_signal, macd_recent_crossover, profitable_reasonable_pe, healthy_roe_above_12pct, manageable_debt_to_equity"
+8,NTPC,6,9,315.9,46.7,10.6,14.5,1.26,306.39,334.92,2.0,328.75,"sma20_above_sma50, rsi_in_range_45_68, macd_recent_crossover, profitable_reasonable_pe, healthy_roe_above_12pct, manageable_debt_to_equity"
+9,PNB,6,9,141.2,45.8,7.1,15.1,,134.98,153.64,2.0,153.52,"uptrend_vs_sma50, sma20_above_sma50, rsi_in_range_45_68, macd_recent_crossover, profitable_reasonable_pe, healthy_roe_above_12pct"
+10,BEL,6,9,404.75,44.2,46.3,26.7,0.0,390.63,432.99,2.0,426.9,"uptrend_vs_sma50, sma20_above_sma50, macd_recent_crossover, profitable_reasonable_pe, healthy_roe_above_12pct, manageable_debt_to_equity"
